@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #B8860B;
+  --color-gold-light: #F9F6EE;
+}
+/* Style Tombol YA, LOGOUT (Primary) */
+.swal2-confirm {
+  transition: all 0.3s ease !important;
+  border: 1px solid black !important;
+}
+
+.swal2-confirm:hover {
+  background-color: #B8860B !important; /* Berubah jadi Emas saat di-hover */
+  border-color: #B8860B !important;
+  transform: translateY(-2px); /* Efek melayang sedikit */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.swal2-confirm:active {
+  transform: translateY(0); /* Efek tertekan saat diklik */
+}
+
+/* Style Tombol BATAL (Secondary/Outline) */
+.swal2-cancel {
+  transition: all 0.3s ease !important;
+}
+
+.swal2-cancel:hover {
+  background-color: #f8f8f8 !important; /* Berubah jadi abu-abu sangat muda */
+  color: #B8860B !important; /* Teks jadi emas */
+  border-color: #B8860B !important;
+  transform: translateY(-2px);
+}
+
+.swal2-cancel:active {
+  transform: translateY(0);
+}
+/* Menghaluskan bayangan SweetAlert agar tidak terlihat kaku */
+.swal2-popup {
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08) !important;
+  padding: 2rem 1rem !important;
+}
+
+/* Memperkecil icon sukses agar proporsional dengan popup yang ramping */
+.swal2-icon {
+  transform: scale(0.7);
+  margin-top: 1rem !important;
+  border-color: #B8860B !important;
+}
+
+.swal2-success-ring {
+  border-color: rgba(184, 134, 11, 0.2) !important;
+}
+
+.swal2-success-line-tip, .swal2-success-line-long {
+  background-color: #B8860B !important;
+}
+.article-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: black;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.article-content blockquote {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  border-left: 4px solid #B8860B;
+  padding-left: 2rem;
+  margin: 3rem 0;
+  color: #8b6e1c;
+}
